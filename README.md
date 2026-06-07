@@ -108,15 +108,13 @@ cd Simon-Says-Game
 
 ## 📸 Screenshots
 
-Add screenshots of your project here.
+### Home Screen
 
-Example:
+![Home Screen](assets/home-screen.png)
 
-- Home Screen
-- Gameplay Screen
-- Game Over Screen
+### Game Over Screen
 
----
+![Game Over Screen](assets/game-over-screen.png)
 
 ## 🎯 Learning Outcomes
 
